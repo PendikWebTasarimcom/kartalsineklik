@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Hemen Sipariş: Premium Sineklik Hızlı Montaj Hizmetleri!!",
+  title: "Kartal Sineklik ve Plise Perde Sistemleri - 2026",
   description:
-    "Hemen Sipariş: Kartal sineklik montajı adrese teslim. Profesyonel ekip, hızlı kurulum ve 2 yıl garanti ile bugün arayınız.",
+    "Kartal sineklik ve plise perde sistemleri 2026 yılında profesyonel montaj hizmeti. Adrese teslim ve kurulum dahil.",
   keywords: [
     "kartal sineklik",
     "sineklik kartal",
