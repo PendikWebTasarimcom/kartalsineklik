@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #83bd81;
+  --dark: #404e5e;
+  --primary-dark: #6aaa68;
+  --primary-light: #d4edcf;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #404e5e;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+::-webkit-scrollbar-thumb {
+  background: #83bd81;
+  border-radius: 3px;
+}
+
+/* Section padding */
+.section-pad {
+  @apply py-16 md:py-24;
+}
+
+/* Prose content */
+.prose-content h2 {
+  @apply text-2xl font-bold text-dark mt-8 mb-4;
+}
+.prose-content h3 {
+  @apply text-xl font-semibold text-dark mt-6 mb-3;
+}
+.prose-content p {
+  @apply text-gray-600 leading-relaxed mb-4;
+}
+.prose-content ul {
+  @apply list-disc list-inside space-y-2 mb-4;
+}
+.prose-content ol {
+  @apply list-decimal list-inside space-y-2 mb-4;
+}
+.prose-content li {
+  @apply text-gray-600;
+}
+.prose-content strong {
+  @apply font-bold text-dark;
+}
+.prose-content em {
+  @apply italic text-dark;
+}
+.prose-content u {
+  @apply underline;
+}
+.prose-content table {
+  @apply w-full border-collapse mb-6 text-sm;
+}
+.prose-content th {
+  @apply bg-primary text-white font-semibold px-4 py-3 text-left;
+}
+.prose-content td {
+  @apply border border-gray-200 px-4 py-3 text-gray-600;
+}
+.prose-content tr:nth-child(even) td {
+  @apply bg-gray-50;
+}
+
+/* FAQ accordion */
+.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Mobile bottom bar safe area */
+.mobile-bar {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
